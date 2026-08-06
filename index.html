@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="MGGS Naveen Taranagar official portal — notices, results, syllabus and smart classes." />
+  <title>MGGS Naveen Taranagar | Official Portal</title>
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    /* (kept your CSS mostly unchanged, only added ticker animation) */
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color:#f0f2f5; color:#333; }
+
+    .top-bar { background-color:#001a33; color:#ffcc00; padding:6px 20px; font-size:13px; display:flex; justify-content:space-between; align-items:center; }
+
+    .header { background:linear-gradient(135deg,#002855,#004080); color:white; padding:20px; text-align:center; border-bottom:4px solid #ffb800; }
+    .header h1 { font-size:26px; text-transform:uppercase; letter-spacing:1.5px; font-weight:700; }
+    .header p { font-size:15px; color:#ffde59; margin-top:5px; font-weight:500; }
+
+    .nav-bar { background-color:#001a33; display:flex; justify-content:center; flex-wrap:wrap; box-shadow:0 3px 6px rgba(0,0,0,0.2); }
+    .nav-bar a { color:white; padding:12px 20px; text-decoration:none; font-size:14px; font-weight:600; transition:0.3s; border-bottom:3px solid transparent; }
+    .nav-bar a:hover { background-color:#003366; border-bottom:3px solid #ffb800; }
+
+    /* CSS Ticker (replacement for <marquee>) */
+    .ticker-container { background-color:#cc0000; color:white; display:flex; align-items:center; padding:8px 15px; font-size:14px; font-weight:bold; overflow:hidden; }
+    .ticker-label { background:#990000; padding:3px 8px; border-radius:4px; margin-right:10px; font-size:12px; text-transform:uppercase; flex:0 0 auto; }
+    .ticker { display:block; white-space:nowrap; flex:1 1 auto; }
+    .ticker p { display:inline-block; padding-left:100%; animation:scroll-left 18s linear infinite; margin:0; }
+    @keyframes scroll-left { 0% { transform:translateX(0%);} 100% { transform:translateX(-100%);} }
+
+    .container { max-width:1100px; margin:20px auto; padding:0 15px; display:grid; grid-template-columns:2fr 1fr; gap:20px; }
+    @media (max-width:768px) { .container { grid-template-columns:1fr; } }
+
+    .panel { background:white; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); padding:20px; margin-bottom:20px; border-top:4px solid #002855; }
+    .panel h2 { font-size:18px; color:#002855; margin-bottom:12px; border-bottom:2px solid #f0f0f0; padding-bottom:8px; display:flex; align-items:center; gap:8px; }
+
+    .notice-item { background:#fffbf0; border-left:4px solid #ffb800; padding:12px; margin-bottom:10px; border-radius:4px; }
+    .notice-title { font-size:15px; font-weight:bold; color:#002855; }
+    .notice-desc { font-size:13.5px; color:#555; margin-top:4px; }
+    .notice-date { font-size:11px; color:#888; margin-top:6px; display:block; }
+
+    .admin-box { background:#eef2f7; border:2px dashed #002855; padding:15px; border-radius:8px; margin-bottom:20px; }
+    .admin-box h3 { font-size:15px; color:#002855; margin-bottom:10px; }
+    .admin-box input, .admin-box textarea { width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:4px; font-size:13px; }
+    .admin-box button { background-color:#28a745; color:white; border:none; padding:10px 15px; border-radius:4px; font-weight:bold; cursor:pointer; width:100%; }
+
+    .principal-img-box { text-align:center; margin-bottom:12px; }
+    .principal-badge { background:#002855; color:white; padding:8px; border-radius:50%; font-size:24px; display:inline-block; width:60px; height:60px; line-height:45px; }
+    .principal-info h4 { color:#002855; font-size:16px; margin-top:5px; }
+    .principal-info p { color:#666; font-size:13px; margin-top:4px; line-height:1.4; }
+
+    .quick-links { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+    .quick-btn { background:#f8f9fa; border:1px solid #ddd; padding:12px; text-align:center; border-radius:6px; font-weight:600; color:#002855; font-size:13px; cursor:pointer; transition:0.2s; text-decoration:none; }
+    .quick-btn:hover { background:#002855; color:white; }
+
+    .footer { background-color:#001a33; color:white; text-align:center; padding:25px; margin-top:40px; font-size:13px; }
+    .developer-tag { color:#ffcc00; font-weight:bold; font-size:15px; margin-top:6px; }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>📍 MGGS Naveen Taranagar, Churu (Rajasthan)</span>
+    <span>📞 Helpline: +91 94136 04343</span>
+  </div>
+
+  <header class="header" role="banner">
+    <h1>Mahatma Gandhi Government School (Naveen)</h1>
+    <p>An English Medium Smart Gurukul | Affiliated to RBSE</p>
+  </header>
+
+  <nav class="nav-bar" role="navigation" aria-label="Main navigation">
+    <a href="#">Home</a>
+    <a href="#">About School</a>
+    <a href="#">Smart Board Classes</a>
+    <a href="#">1st &amp; 2nd Term Results</a>
+    <a href="#">Syllabus (1 to 11)</a>
+    <a href="#">Contact Us</a>
+  </nav>
+
+  <div class="ticker-container" aria-hidden="false">
+    <span class="ticker-label">LATEST</span>
+    <div class="ticker" aria-hidden="false" aria-live="polite">
+      <p>🔥 Admissions Open for 2026-27 Session | Digital Syllabus &amp; Term Results Portal is now active under Principal Dr. Ashok Jangir.</p>
+    </div>
+  </div>
+
+  <main class="container" role="main">
+    <section>
+      <div class="admin-box" aria-labelledby="admin-title">
+        <h3 id="admin-title">⚡ Webmaster Control Panel (Admin Live Update)</h3>
+        <form id="noticeForm" novalidate>
+          <label class="sr-only" for="noticeTitle">Notice title</label>
+          <input type="text" id="noticeTitle" name="title" placeholder="Notice Title (e.g., Class 10 Result Declared)" maxlength="120" />
+          <label class="sr-only" for="noticeDesc">Notice description</label>
+          <textarea id="noticeDesc" name="desc" rows="2" placeholder="Write full details or updates here..." maxlength="1000"></textarea>
+          <button type="submit" id="publishBtn">Publish to Official Board 🚀</button>
+        </form>
+        <p style="font-size:12px;color:#666;margin-top:8px;">Note: For production, replace this with a secured server endpoint and authenticated admin.</p>
+      </div>
+
+      <div class="panel" aria-labelledby="board-title">
+        <h2 id="board-title">📢 Official Notice Board &amp; Updates</h2>
+        <!-- aria-live region so screen readers announce new notices -->
+        <div id="noticeContainer" role="region" aria-live="polite" aria-atomic="false">
+          <!-- notices populated by JS (safe textContent rendering) -->
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="panel" aria-labelledby="principal-title">
+        <h2 id="principal-title">Principal's Desk</h2>
+        <div class="principal-img-box">
+          <div class="principal-badge" role="img" aria-label="Principal portrait">👨‍🏫</div>
+        </div>
+        <div class="principal-info">
+          <h4>Dr. Ashok Jangir</h4>
+          <p><em>"Our vision is to blend modern digital education with strong core values, turning MGGS Taranagar into a benchmark of excellence."</em></p>
+        </div>
+      </div>
+
+      <div class="panel" aria-labelledby="quick-title">
+        <h2 id="quick-title">Quick Portals</h2>
+        <div class="quick-links">
+          <a href="#" class="quick-btn">📊 Class 1-5 Results</a>
+          <a href="#" class="quick-btn">📈 Class 6-10 Results</a>
+          <a href="#" class="quick-btn">📚 Class 11 Syllabus</a>
+          <a href="#" class="quick-btn">🖥️ Smart Classes</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>© 2026 MGGS Naveen Taranagar, Churu, Rajasthan. All Rights Reserved.</p>
+    <p class="developer-tag">Designed &amp; Developed by Rehan (Lead Tech Founder)</p>
+  </footer>
+
+  <script defer>
+    // Safer notice management: DOM-based rendering and safe storage parsing
+    (function () {
+      const STORAGE_KEY = 'mggs_board_notices_v1';
+      const noticeContainer = document.getElementById('noticeContainer');
+      const form = document.getElementById('noticeForm');
+      const titleEl = document.getElementById('noticeTitle');
+      const descEl = document.getElementById('noticeDesc');
+
+      function safeParse(raw) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) return [];
+          return parsed;
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function templates_defaultNotice() {
+        return {
+          title: 'Welcome to Digital Portal',
+          desc: 'The official smart learning and announcement portal has been initialized for classes 1 to 11.',
+          time: 'Status: Verified & Live'
+        };
+      }
+
+      function getNotices() {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const list = safeParse(raw);
+        if (list.length === 0) {
+          return [templates_defaultNotice()];
+        }
+        return list;
+      }
+
+      function saveNotices(notices) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(notices));
+        } catch (e) {
+          console.error('Could not save notices to localStorage', e);
+        }
+      }
+
+      function createNoticeElement(item) {
+        const root = document.createElement('div');
+        root.className = 'notice-item';
+
+        const t = document.createElement('div');
+        t.className = 'notice-title';
+        t.textContent = item.title || '';
+
+        const d = document.createElement('div');
+        d.className = 'notice-desc';
+        d.textContent = item.desc || '';
+
+        const dt = document.createElement('span');
+        dt.className = 'notice-date';
+        dt.textContent = item.time || '';
+
+        root.appendChild(t);
+        root.appendChild(d);
+        root.appendChild(dt);
+        return root;
+      }
+
+      function renderNotices() {
+        // clear and re-render using DOM methods to avoid HTML injection
+        while (noticeContainer.firstChild) noticeContainer.removeChild(noticeContainer.firstChild);
+        const notices = getNotices();
+        notices.forEach(item => {
+          const el = createNoticeElement(item);
+          noticeContainer.appendChild(el);
+        });
+      }
+
+      function publishNoticeToLocal(title, desc) {
+        const now = new Date();
+        const timeStr = now.toLocaleDateString() + ' ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        const newNotice = { title: title, desc: desc, time: 'Published: ' + timeStr + ' | Verified by Admin' };
+
+        const notices = safeParse(localStorage.getItem(STORAGE_KEY)) || [];
+        notices.unshift(newNotice);
+        saveNotices(notices);
+        renderNotices();
+      }
+
+      // Form handling (client-side). Replace with authenticated server call in production.
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        const title = (titleEl.value || '').trim();
+        const desc = (descEl.value || '').trim();
+
+        if (!title || !desc) {
+          // Friendly localized message
+          alert('Bhai, title aur description dono bharna zaroori hai!');
+          return;
+        }
+        if (title.length > 120 || desc.length > 1000) {
+          alert('Title or description too long.');
+          return;
+        }
+
+        // For production, POST to authenticated API endpoint instead:
+        // fetch('/api/notices', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({title,desc}) })
+
+        publishNoticeToLocal(title, desc);
+        titleEl.value = '';
+        descEl.value = '';
+        titleEl.focus();
+      });
+
+      // Initial render
+      renderNotices();
+    })();
+  </script>
+</body>
+</html>
